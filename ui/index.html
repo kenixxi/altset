@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ALTSET</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="bar" data-tauri-drag-region>
+  <img src="mark.svg" alt="" data-tauri-drag-region><b data-tauri-drag-region>ALTSET</b>
+  <button data-win="minimize" aria-label="Minimize"><svg viewBox="0 0 10 10"><path d="M0 5h10"/></svg></button>
+  <button data-win="toggleMaximize" aria-label="Maximize"><svg viewBox="0 0 10 10"><path d="M.5.5h9v9h-9z"/></svg></button>
+  <button data-win="close" class="x" aria-label="Close"><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0L0 10"/></svg></button>
+</header>
+<div class="shell">
+  <nav aria-label="Main">
+    <button data-page="accounts" aria-current="page"><svg viewBox="0 0 20 20"><circle cx="8" cy="7" r="3.200"/><path d="M2.300 16.500c.5-3 2.800-4.700 5.700-4.700s5.200 1.700 5.700 4.700M13 4.200a3 3 0 0 1 0 5.600M15 12.300c1.500.7 2.400 2.200 2.700 4.200"/></svg>Accounts</button>
+    <button data-page="game"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="6.500"/><path d="M10 1.500v5M10 13.500v5M1.500 10h5M13.500 10h5"/></svg>Game settings</button>
+    <div id="upd" class="low" role="status" hidden></div>
+    <button data-page="app"><svg viewBox="0 0 20 20"><path d="M2.500 6h6M13.500 6h4M2.500 14h4M11.500 14h6"/><circle cx="11" cy="6" r="2.500"/><circle cx="9" cy="14" r="2.500"/></svg>App</button>
+  </nav>
+  <main>
+    <section id="accounts"></section>
+    <section id="game" hidden></section>
+    <section id="app" hidden></section>
+  </main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="crosshair.js"></script><script src="valorant.js"></script><script src="settings.js"></script><script src="main.js"></script>
+</body></html>
